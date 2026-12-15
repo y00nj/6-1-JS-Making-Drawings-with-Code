@@ -8,11 +8,18 @@ void setup() {
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
   fill(255,255,255,0);
-  strokeWeight(3);
+  strokeWeight(2);
+  
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   ellipse(50,50,100,80);
-  
+  ellipse(200, 200, 300, 350);
+ellipse(200, 200, 100, 100);
+  ellipse(50, 32, 100, 80);
+ ellipse(10, 10, 10, 10);
+ ellipse(40, 10, 10, 10);
+  ellipse(40, 44, 40, 10);
+    ellipse(400, 400, 1000, 110);
 
 }
 
